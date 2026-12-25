@@ -1,7 +1,7 @@
 [package]
 name = "madium"
 version = "0.1.0"
-description = "Madium — Roblox Multi-Instance Manager, Tooling & MCP Integration Suite"
+description = "Madium"
 edition = "2021"
 
 [lib]
